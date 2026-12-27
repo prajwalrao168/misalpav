@@ -1,0 +1,51 @@
+# Build directories
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+
+# CMake / Ninja artifacts (if generated in-source)
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+CTestTestfile.cmake
+Testing/
+CMakeUserPresets.json
+
+# Compiled outputs & shaders
+*.o
+*.d
+*.a
+*.so
+*.so.*
+*.spv
+
+# Tooling & clangd
+compile_commands.json
+.cache/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Crash & debug artifacts
+core
+core.*
+vgcore.*
+
+# OS
+.DS_Store
+
+# Local notes & agent config
+/docs/
+/AGENTS.md
